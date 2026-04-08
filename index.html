@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FASHION.</div>
+        <ul>
+            <li>Home</li>
+            <li>Shop</li>
+            <li>Categories</li>
+            <li>Contact</li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user"></i>
+            <i class="fas fa-shopping-cart" id="cart-icon"> <span id="cart-count">0</span></i>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p>SUMMER COLLECTION</p>
+            <h1>NEW ARRIVALS</h1>
+            <button class="btn-shop">SHOP NOW</button>
+        </div>
+    </section>
+
+    <h2 class="section-title">Featured Products</h2>
+    <div class="products-container" id="products-list">
+        <!-- سيتم جلب المنتجات من Firebase هنا -->
+    </div>
+
+    <!-- Firebase Scripts -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
